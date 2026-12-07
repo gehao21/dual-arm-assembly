@@ -4,7 +4,7 @@ Published project: https://gehao21.github.io/dual-arm-assembly/
 
 ## Direct resources
 
-- Paper: https://gehao21.github.io/dual-arm-assembly/assets/paper.pdf
+- Paper: https://gehao21.github.io/dual-arm-assembly/paper.html
 - Video MP4: https://gehao21.github.io/dual-arm-assembly/Dual_Attention_Visual_Force_RL_Dual_Arm_Assembly_Video.mp4
 - Poster QR codes are delivered separately and are not shown on the website.
 
@@ -29,3 +29,5 @@ The paper and figures retain their original rights. This repository does not gra
 Update the author-manuscript BibTeX once formal publication metadata is available.
 
 Display equations use native MathML. Paper and video links use GitHub Pages PDF/MP4 URLs for browser viewing, without download attributes.
+
+The paper QR and all manuscript reading links open `paper.html`, a self-hosted eight-page HTML reader with page and zoom controls. Reading does not depend on a browser PDF plugin. Original PDF remains available as an optional resource.
